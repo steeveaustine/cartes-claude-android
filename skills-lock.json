@@ -1,12 +1,103 @@
 {
   "version": 2,
   "skills": {
+    "baseline-ui": {
+      "source": "ibelick/skills",
+      "commit": "d6b14c379c5b5450d2a2584e27ee722a799d30fb",
+      "sourceType": "github",
+      "skillPath": "skills/baseline-ui/SKILL.md",
+      "computedHash": "a7336b9eab7479fb012abc59030fcd9736a31fc6c7cffc0dd9f90b36e34861aa"
+    },
+    "component-canvas": {
+      "source": "ibelick/skills",
+      "commit": "d6b14c379c5b5450d2a2584e27ee722a799d30fb",
+      "sourceType": "github",
+      "skillPath": "skills/component-canvas/SKILL.md",
+      "computedHash": "9421fe57a5026408838ef15c9dd16d73ccd6fdfed90de345faa26d17499f5771"
+    },
+    "create-canvas": {
+      "source": "ibelick/skills",
+      "commit": "d6b14c379c5b5450d2a2584e27ee722a799d30fb",
+      "sourceType": "github",
+      "skillPath": "skills/create-canvas/SKILL.md",
+      "computedHash": "b0d276b1711150ec106060d2f5d88c053246e24057a0d575193079976eb97348"
+    },
+    "create-design-md": {
+      "source": "ibelick/skills",
+      "commit": "d6b14c379c5b5450d2a2584e27ee722a799d30fb",
+      "sourceType": "github",
+      "skillPath": "skills/create-design-md/SKILL.md",
+      "computedHash": "2fd65eb377fb0081ae1eb9217856f1dbe5de0f0b5607c6df8f3349708a664ecb"
+    },
+    "device-frames": {
+      "source": "ibelick/skills",
+      "commit": "d6b14c379c5b5450d2a2584e27ee722a799d30fb",
+      "sourceType": "github",
+      "skillPath": "skills/device-frames/SKILL.md",
+      "computedHash": "fb373ad850c221c406bd44eb1126a2cacabc8a48741f18264e7f9f8d73be1499"
+    },
+    "filming-software": {
+      "source": "ibelick/skills",
+      "commit": "d6b14c379c5b5450d2a2584e27ee722a799d30fb",
+      "sourceType": "github",
+      "skillPath": "skills/filming-software/SKILL.md",
+      "computedHash": "07d66b9211a3b554101fd9279a5a37d0bac5b2b4494fd460847d3d8d3249f212"
+    },
+    "fixing-accessibility": {
+      "source": "ibelick/skills",
+      "commit": "d6b14c379c5b5450d2a2584e27ee722a799d30fb",
+      "sourceType": "github",
+      "skillPath": "skills/fixing-accessibility/SKILL.md",
+      "computedHash": "50fe52aae0661c5aef2d1ed868bbfcda877ce96a6ec16ffa1c8a77dc83ea9695"
+    },
+    "fixing-metadata": {
+      "source": "ibelick/skills",
+      "commit": "d6b14c379c5b5450d2a2584e27ee722a799d30fb",
+      "sourceType": "github",
+      "skillPath": "skills/fixing-metadata/SKILL.md",
+      "computedHash": "b71eee5b670eb1b55ff5f62d65a3e6eed642faf1ade02fb79c2d6c03b36938e2"
+    },
+    "fixing-motion-performance": {
+      "source": "ibelick/skills",
+      "commit": "d6b14c379c5b5450d2a2584e27ee722a799d30fb",
+      "sourceType": "github",
+      "skillPath": "skills/fixing-motion-performance/SKILL.md",
+      "computedHash": "f9d9c68f117fdf33701fc8b103bfefda48903aa68bef70e157ae8f455c954daa"
+    },
     "impeccable": {
       "source": "pbakaus/impeccable",
       "commit": "e133001fee028d577d3640aecc107f4d6805cf34",
       "sourceType": "github",
       "skillPath": ".agents/skills/impeccable/SKILL.md",
       "computedHash": "234be67eac266e5641ca94c04a1e13a8bc8d811ae6913db63a899cac5fc7fd41"
+    },
+    "improve-ui": {
+      "source": "ibelick/skills",
+      "commit": "d6b14c379c5b5450d2a2584e27ee722a799d30fb",
+      "sourceType": "github",
+      "skillPath": "skills/improve-ui/SKILL.md",
+      "computedHash": "7f913010ca7e6b5c224d928d4f2500438d7daacebb25f00e2f4df3bed513d51d"
+    },
+    "photographing-software": {
+      "source": "ibelick/skills",
+      "commit": "d6b14c379c5b5450d2a2584e27ee722a799d30fb",
+      "sourceType": "github",
+      "skillPath": "skills/photographing-software/SKILL.md",
+      "computedHash": "85b404202451bd350583b5eeac72106c3f9ec221a9f4bd110c9335e25b828a2d"
+    },
+    "session-reels": {
+      "source": "ibelick/skills",
+      "commit": "d6b14c379c5b5450d2a2584e27ee722a799d30fb",
+      "sourceType": "github",
+      "skillPath": "skills/session-reels/SKILL.md",
+      "computedHash": "e8fea256729452fd98222a4404fadc2193185ec2731188e87617c40b17c61b42"
+    },
+    "ui-skills-root": {
+      "source": "ibelick/skills",
+      "commit": "d6b14c379c5b5450d2a2584e27ee722a799d30fb",
+      "sourceType": "github",
+      "skillPath": "skills/ui-skills-root/SKILL.md",
+      "computedHash": "1eb4241459d13315bb10930554de1ad20bf74568bd5d0f10f4cc0edee1b72439"
     }
   }
 }
